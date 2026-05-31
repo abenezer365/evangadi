@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Viewer</title>
+    <style>
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>All Products</h1>
+    <div id="container">
+        <table id="wrapper">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Color</th>
+                </tr>
+            </thead>
+            <tbody id="productBody"></tbody>
+        </table>
+    </div>
+
+    <script>
+        const productBody = document.getElementById('productBody');
+
+        async function fetchData() {
+            try {
+                const response = await fetch("http://localhost:3000/products");
+                const data = await response.json();
+
+                data.products.forEach(product => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+            <td>${product.product_id}</td>
+            <td>${product.product_name}</td>
+            <td>${product.color_name ?? 'No color'}</td>
+          `;
+                    productBody.appendChild(tr);
+                });
+
+            } catch (err) {
+                console.error("Failed to fetch products:", err);
+            }
+        }
+
+        fetchData();
+    </script>
+</body>
+
+</html>

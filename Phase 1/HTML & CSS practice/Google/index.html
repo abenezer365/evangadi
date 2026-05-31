@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google</title>
+    <link rel="shortcut icon" href="Media/68.svg" type="image/x-icon">
+    <style>
+        body {
+            background-color: #202124;
+            margin: 0;
+        }
+
+        header {
+            display: flex;
+            float: right;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .account {
+            width: 32px;
+            border-radius: 100%;
+        }
+
+        .header-txt {
+            margin-right: 20px;
+            text-decoration: none;
+            color: white;
+        }
+
+        .icon-tools {
+            margin-right: 20px;
+        }
+
+        .sec-gif {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .gif {
+            width: 370px;
+            margin-top: 20px;
+        }
+
+        .share {
+            background-color: rgba(255, 255, 255, 0.007);
+            border-radius: 100%;
+            border: 3px solid rgba(255, 255, 255, 0.007);
+            cursor: pointer;
+        }
+
+        .sec-search {
+            display: flex;
+            justify-content: center;
+        }
+
+        .Search-desc {
+            display: flex;
+            padding-left: 15px;
+            margin-top: 20px;
+            width: 563px;
+            height: 36px;
+            background-color: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.253);
+            border-radius: 20px;
+            transition: 0.2s;
+        }
+
+        .Search-desc:hover {
+            background-color: rgba(255, 255, 255, 0.082);
+            border: rgba(255, 255, 255, 0.123));
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+            margin-top: 31px;
+
+        }
+
+        .btn-1 {
+            width: 106px;
+            height: 36px;
+            margin-right: 5px;
+            border-radius: 8px;
+            border: none;
+            background-color: rgba(255, 255, 255, 0.116);
+            color: white;
+            cursor: pointer;
+        }
+
+        .btn-2 {
+            width: 106px;
+            height: 36px;
+            margin-right: 5px;
+            border-radius: 8px;
+            border: none;
+            background-color: rgba(255, 255, 255, 0.116);
+
+            color: white;
+            cursor: pointer;
+        }
+
+        .description {
+            text-decoration: none;
+            text-align: center;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: small;
+            margin-top: 25px;
+        }
+
+        .lang-individually {
+            text-decoration: none;
+            color: rgb(124, 170, 255);
+        }
+
+        .lang {
+            margin-bottom: 142px;
+        }
+
+        .et-txt {
+            color: white;
+            padding: 15px 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.123);
+        }
+
+        .foot-container {
+            width: 100%;
+            height: 100%;
+            background-color: rgb(23, 23, 23);
+            padding-bottom: 23px;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 12px;
+        }
+
+        .footer-txt {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            margin-bottom: 0px;
+            font-size: 14px;
+            font-family: Arial, sans-serif;
+            margin-left: 17px;
+            margin-right: 17px;
+            padding-left: 5px;
+
+        }
+
+        .footer-txt:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a class="header-txt" href="#">Gmail</a>
+        <a class="header-txt" href="#">ምስሎች</a>
+        <a class="icon-tools" href="#"><img class="tools" src="Media/Google_Tools.svg" alt="Google Tools"></a>
+        <a href="#"><img class="account" src="Media/Circle_Google_acount.jpg" alt="Google acount"></a>
+    </header>
+    <div class="sec-gif">
+        <div class="gif-contaier">
+            <img class="gif" src="Media/paris-games-gif.gif" alt="">
+            <img class="share" src="Media/share_icon.svg" alt="">
+        </div>
+    </div>
+    <div class="sec-search">
+        <form action="Search">
+            <label for="Search"></label>
+            <input class="Search-desc" type="text" name="Search" placeholder="">
+
+        </form>
+    </div>
+    <div class="btn">
+        <button class="btn-1">Google ፍለጋ</button>
+        <button class="btn-2">እድለኛ ነኝ</button>
+    </div>
+    <div class="lang">
+        <p class="description">Google በእነዚህ ይቀርባል፦ &nbsp;
+            <a class="lang-individually" href="">English</a>&nbsp;&nbsp;
+            <a class="lang-individually" href="">ትግርኛ</a>&nbsp;&nbsp;
+            <a class="lang-individually" href="">Soomaali</a>&nbsp;&nbsp;
+            <a class="lang-individually" href="">Afaan Oromoo</a>
+        </p>
+    </div>
+    <div class="foot-container">
+        <div class="et-txt">ኢትዮጵያ</div>
+        <div class="footer">
+            <div class="left"> <a class="footer-txt" href="#">ስለ</a>
+                <a class="footer-txt" href="#">ማስታወቂያ</a>
+                <a class="footer-txt" href="#">ንግድ</a>
+                <a class="footer-txt" href="#">ፍለጋ እንዴት እንደሚሰራ</a>
+            </div>
+            <div class="right"> <a class="footer-txt" href="#">ግላዊነት</a>
+                <a class="footer-txt" href="#">ውል</a>
+                <a class="footer-txt" href="#">ቅንብሮች</a>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

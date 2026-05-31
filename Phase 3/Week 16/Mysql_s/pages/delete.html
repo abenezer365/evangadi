@@ -1,0 +1,47 @@
+<style>
+    form {
+        max-width: 400px;
+        margin: 40px auto;
+        background: #1e1e1e;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    }
+
+    label,
+    input {
+        display: block;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    input[type="text"] {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background: #2c2c2c;
+        color: white;
+    }
+
+    input[type="submit"] {
+        padding: 12px;
+        background: #ff3b30;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+        background: #cc2b25;
+    }
+</style>
+
+
+<body>
+    <h1 style="text-align: center;">Delete Product</h1>
+    <form action="/delete-product" method="POST">
+        <label for="deleted">Enter Product ID to Delete:</label>
+        <input type="text" id="id" name="deleted" required>
+        <input type="submit" value="Delete">
+    </form>

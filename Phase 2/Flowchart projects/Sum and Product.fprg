@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 07:45:10 AM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNzoyNjo1OSBBTTsyNzcz"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNzo0NToxMCBBTTsyOzI4NzA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num1, num2" type="Integer" array="False" size=""/>
+            <declare name="sum, product" type="Integer" array="False" size=""/>
+            <output expression="&quot;write two numbers!&quot;" newline="True"/>
+            <input variable="num1"/>
+            <input variable="num2"/>
+            <assign variable="sum" expression="num1 + num2"/>
+            <assign variable="product" expression="num1 * num2"/>
+            <output expression="&quot;the sum of two numbers = &quot; &amp; sum" newline="True"/>
+            <output expression="&quot;the product of two numbers is = &quot; &amp; product" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

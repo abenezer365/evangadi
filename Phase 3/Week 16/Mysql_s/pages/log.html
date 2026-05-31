@@ -1,0 +1,41 @@
+<style>
+    h1 {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .log-box {
+        background-color: #1e1e1e;
+        border-radius: 10px;
+        padding: 20px;
+        height: 500px;
+        overflow-y: auto;
+        white-space: pre-wrap;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+    }
+
+    .log-entry {
+        margin-bottom: 10px;
+        padding: 8px;
+        border-radius: 6px;
+    }
+
+    .success {
+        color: #28a745;
+    }
+
+    .error {
+        color: #ff4d4d;
+    }
+
+    .timestamp {
+        font-size: 12px;
+        color: #888;
+    }
+</style>
+
+<body>
+    <h1>System Logs</h1>
+    <div class="log-box" id="logs">
+        <!-- Logs will be dynamically inserted here by Express -->
+    </div>

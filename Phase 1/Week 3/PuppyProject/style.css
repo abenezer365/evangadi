@@ -1,0 +1,76 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+header{
+    padding: 14px;
+}
+.blue-bg{
+    background-color:#195774;
+    display: flex;
+    justify-content: center;
+}
+.white-txt{
+    color: white;
+    font-family: "Poppins", serif;
+    font-weight: 600;
+    font-style: normal;
+}
+.banner .banner-img{
+    width: 100%;
+}
+.banner{
+    margin-bottom: 80px;
+}
+
+.missing-puppy{
+    width: 310px;
+    height: 310px;
+    background-color: #EE4D65;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.missing-txt{
+    font-family: "Poppins", serif;
+    font-weight: 400;
+    text-align: center;
+    font-size: 3rem;
+}
+
+.upper-pupies{
+    display: flex;
+    justify-content: space-between;
+    width:960px;
+    margin: 0 auto;
+}
+.pup{
+    padding: 15px;
+}
+.more-txt{
+    font-family: "Poppins", serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 2.5rem;
+    padding: 64px 0px 74px;
+}
+.pupies-txt{
+    display: flex;
+    justify-content: center;
+}
+.Lower-pupies{
+    display: flex;
+    justify-content: center;
+}
+.pups{
+    padding: 0 35px;
+    margin-bottom: 75px;
+}
+.footer-txt{
+    padding: 100px 0px;
+    font-size:2rem;
+}

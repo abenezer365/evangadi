@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 10:08:43 AM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswODo0OTowMyBBTTsyNzY4"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODsxMDowODo0MyBBTTsxOzI4Njg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="sum" type="Integer" array="False" size=""/>
+            <assign variable="sum" expression="0"/>
+            <declare name="num" type="Integer" array="False" size=""/>
+            <for variable="num" start="0" end="10" direction="inc" step="2">
+                <assign variable="sum" expression="sum+num"/>
+            </for>
+            <output expression="&quot;The sum is &quot; &amp; sum" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

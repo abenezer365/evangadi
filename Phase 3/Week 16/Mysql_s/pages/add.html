@@ -1,0 +1,124 @@
+<style>
+    :root {
+        --bg: #121212;
+        --card: #181818;
+        --primary: #0071e3;
+        --primary-hover: #005bb5;
+        --success: #28a745;
+        --success-hover: #1e7e34;
+        --text: #eaeaea;
+        --label: #aaaaaa;
+    }
+
+    main {
+        max-width: 600px;
+        margin: 20px auto;
+        background-color: var(--card);
+        padding: 30px;
+        border-radius: 14px;
+        /* box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); */
+        animation: slideUp 0.8s ease-out;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    label {
+        font-weight: 600;
+        color: var(--label);
+        font-size: 14px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    textarea {
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        background-color: #2b2b2b;
+        color: var(--text);
+        transition: 0.3s ease;
+    }
+
+    input:focus,
+    textarea:focus {
+        outline: none;
+        background-color: #333;
+        box-shadow: 0 0 0 2px var(--primary);
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: 60px;
+    }
+
+    input[type="submit"] {
+        background-color: var(--success);
+        color: white;
+        border: none;
+        padding: 14px;
+        font-size: 16px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+        background-color: var(--success-hover);
+        transform: scale(1.03);
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+<main>
+    <form action="/add-product" method="POST">
+        <label for="name">Product Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description"></textarea>
+        <label for="brief">Brief description</label>
+        <textarea id="brief" name="brief"></textarea>
+
+        <label for="price">Price</label>
+        <input type="text" id="price" name="price">
+
+        <label for="monthly_plan">Monthly Plan</label>
+        <input type="text" id="monthly_plan" name="monthly_plan">
+
+        <label for="url">URL</label>
+        <input type="text" id="url" name="url">
+
+        <label for="img">Image URL</label>
+        <input type="text" id="img" name="image_url">
+
+        <input type="submit" value="Add Product">
+    </form>
+</main>

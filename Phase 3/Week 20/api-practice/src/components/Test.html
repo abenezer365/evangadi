@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sample YouTube Videos</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #f1f1f1;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 40px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .video-card {
+            background-color: #1e1e1e;
+            border-radius: 12px;
+            overflow: hidden;
+            padding: 15px;
+            transition: transform 0.3s ease;
+            animation: fadeIn 0.4s ease-in;
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .thumbnail {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .video-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px 0 5px;
+        }
+
+        .video-description {
+            font-size: 14px;
+            color: #cccccc;
+            margin-bottom: 8px;
+        }
+
+        .video-date {
+            font-size: 12px;
+            color: #888888;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Sample YouTube Videos</h1>
+
+    <div class="video-grid">
+        <!-- Video 1 -->
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">How to Learn React in 2025</div>
+            <div class="video-description">A short guide on mastering React with modern tools and techniques.</div>
+            <div class="video-date">Published: Jan 15, 2025</div>
+        </div>
+
+        <!-- Repeat 8 more cards with different data -->
+
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">10 JavaScript Tricks You Never Knew</div>
+            <div class="video-description">Explore some of the lesser-known features of JavaScript.</div>
+            <div class="video-date">Published: Feb 02, 2025</div>
+        </div>
+
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">Understanding CSS Grid in 5 Minutes</div>
+            <div class="video-description">A quick and simple explanation of CSS Grid layout system.</div>
+            <div class="video-date">Published: Feb 10, 2025</div>
+        </div>
+
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">Mastering Async/Await in JavaScript</div>
+            <div class="video-description">Learn how to write cleaner asynchronous code with async/await.</div>
+            <div class="video-date">Published: Mar 01, 2025</div>
+        </div>
+
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">Dark Mode Design Tips</div>
+            <div class="video-description">How to design great-looking dark mode UIs for websites and apps.</div>
+            <div class="video-date">Published: Mar 15, 2025</div>
+        </div>
+
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">React vs Vue: 2025 Edition</div>
+            <div class="video-description">A fair comparison between React and Vue for modern projects.</div>
+            <div class="video-date">Published: Apr 01, 2025</div>
+        </div>
+
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">Intro to TypeScript</div>
+            <div class="video-description">Start your TypeScript journey with this beginner-friendly guide.</div>
+            <div class="video-date">Published: Apr 10, 2025</div>
+        </div>
+
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">Optimizing Web Performance</div>
+            <div class="video-description">Tips and techniques for faster-loading websites.</div>
+            <div class="video-date">Published: Apr 22, 2025</div>
+        </div>
+
+        <div class="video-card">
+            <img class="thumbnail" src="https://via.placeholder.com/320x180" alt="Video Thumbnail">
+            <div class="video-title">Beginner's Guide to Node.js</div>
+            <div class="video-description">Learn how to build backend services using Node.js and Express.</div>
+            <div class="video-date">Published: May 01, 2025</div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

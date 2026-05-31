@@ -1,0 +1,2 @@
+The value of 14 when passed through the myMultiplier(from myFirst module) function is 28
+The value of 14 when passed through the myMultiplier(from mySecond module) function is 42

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Fylo data storage component</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+    * {
+      padding: 0;
+      margin: 0;
+      font-family: "Raleway", sans-serif;
+      font-optical-sizing: auto;
+      font-style: normal;
+    }
+
+    body {
+      background-color: hsl(229, 57%, 11%);
+      overflow-x: hidden;
+      overflow-y: hidden;
+    }
+
+    .Main-container {
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      align-items: flex-end;
+    }
+
+    .bg-desktop {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      max-width: 100%;
+      z-index: -1;
+    }
+
+    .left-container {
+      display: flex;
+      background-color: hsl(228, 56%, 26%);
+      width: 187px;
+      height: 152px;
+      padding: 20px 30px;
+      border-radius: 6px;
+      border-top-right-radius: 50px;
+      box-shadow: 6px 10px 15px rgba(0, 0, 0, 0.096);
+      flex-direction: column;
+      align-items: flex-start;
+      align-content: center;
+      justify-content: center;
+    }
+
+    .top-logo {
+      width: 100px;
+      margin-bottom: 10px;
+    }
+
+    .bottom img {
+      cursor: pointer;
+      margin-right: 20px;
+      margin-top: 17px;
+      padding: 7px;
+      background-color: hsl(229, 57%, 11%);
+      border-radius: 5px;
+      width: 33px;
+      height: 30px;
+    }
+
+    .bottom {
+      display: flex;
+    }
+
+    .right-container {
+      position: relative;
+      margin-left: 30px;
+      padding: 40px 30px;
+      width: 500px;
+      background-color: hsl(228, 56%, 26%);
+      border-radius: 10px;
+    }
+
+    .amount {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .right-txt {
+      color: rgb(255, 226, 244);
+    }
+
+    .toggle {
+      cursor: pointer;
+      margin: 15px 0 5px 0;
+      display: flex;
+      width: 100%;
+      height: 15px;
+      background-color: hsl(228, 63%, 19%);
+      border-radius: 20px;
+      border: 2px solid hsl(228, 63%, 19%);
+    }
+
+    .toggle-value {
+      display: flex;
+      width: 80%;
+      height: 15px;
+      background: linear-gradient(to right, hsl(6, 100%, 80%), hsl(335, 100%, 65%));
+      border-radius: 20px;
+      justify-content: flex-end;
+    }
+
+    .both-circle-and-toggle-value {
+      display: flex;
+    }
+
+    .circle {
+      display: flex;
+      width: 15px;
+      height: 15px;
+      border-radius: 100%;
+      background-color: aliceblue;
+    }
+
+    .comment {
+      cursor: help;
+      position: absolute;
+      top: -31px;
+      right: 56px;
+      display: flex;
+      padding: 10px 20px;
+      background-color: white;
+      border-radius: 10px;
+      z-index: 100;
+      align-items: center;
+      width: 135px;
+    }
+
+    @media(max-width:425px) {
+      body {
+        width: 100%;
+        height: 100vh;
+        background: url(./images/bg-mobile.png);
+        background-repeat: no-repeat;
+        background-size: 100%;
+      }
+
+      .Main-container {
+        margin-left: 30px;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        z-index: 100;
+        align-items: flex-start;
+      }
+
+      .bg-desktop {
+        display: none;
+      }
+
+      .right-container {
+        margin-top: 30px;
+        margin-left: 0px;
+        position: relative;
+        width: 67vw;
+        padding: 40px 30px;
+        background-color: hsl(228, 56%, 26%);
+        border-radius: 10px;
+      }
+
+      .comment {
+        position: absolute;
+        top: 118px;
+        right: 53px;
+        display: flex;
+        padding: 1px -3px;
+        background-color: white;
+        border-radius: 10px;
+        z-index: 100;
+        align-items: center;
+        width: 120px;
+      }
+
+      .right-txt {
+        font-size: 12px;
+      }
+
+      .comment-txt-heading {
+        font-size: 19px;
+      }
+
+      .comment-txt-title {
+        font-size: 14px;
+      }
+
+      .toggle {
+        margin: 7px 0px 5px 0px;
+      }
+    }
+
+    @media(min-width:1400px) {
+      .Main-container {
+        height: 52vh;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <img class="bg-desktop" src="./images/bg-desktop.png" alt="">
+  <div class="Main-container">
+    <div class="left-container">
+      <img class="top-logo" src="./images/logo.svg" alt="">
+      <div class="bottom">
+        <img src="./images/icon-document.svg" alt="">
+        <img src="./images/icon-folder.svg" alt="">
+        <img src="./images/icon-upload.svg" alt="">
+      </div>
+    </div>
+    <!--right column-->
+    <div class="right-container">
+      <p class="right-txt">You have used <strong>815 GB </strong>of your storage</p>
+      <div class="toggle">
+        <div class="toggle-value">
+          <div class="circle"></div>
+        </div>
+      </div>
+      <div class="amount">
+        <p class="right-txt">0 GB</p>
+        <p class="right-txt">1000 GB</p>
+      </div>
+      <div class="comment">
+        <h1 class="comment-txt-heading">185 &nbsp;</h1>
+        <p class="comment-txt-title"> GB LEFT</p>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

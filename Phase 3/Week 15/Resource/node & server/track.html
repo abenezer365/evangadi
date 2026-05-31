@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>50% Watched Tracker</title>
+    <style>
+        /* Simple popup */
+        #popup {
+            display: none;
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+    <script>
+        let player;
+        let hasShown50 = false;
+
+        function onYouTubeIframeAPIReady() {
+            player = new YT.Player('videoPlayer', {
+                videoId: 'YE7VzlLtp-4', // short public video
+                events: {
+                    'onStateChange': onPlayerStateChange
+                }
+            });
+        }
+
+        function onPlayerStateChange(event) {
+            if (event.data == YT.PlayerState.PLAYING) {
+                // Start checking progress every second
+                setInterval(checkProgress, 1000);
+            }
+        }
+
+        function checkProgress() {
+            if (!player || !player.getDuration) return;
+
+            const duration = player.getDuration();
+            const currentTime = player.getCurrentTime();
+
+            const percent = (currentTime / duration) * 100;
+
+            if (percent >= 50 && !hasShown50) {
+                showPopup("🎉 You reached 50% of the video!");
+                hasShown50 = true;
+            }
+        }
+
+        function showPopup(message) {
+            const popup = document.getElementById('popup');
+            popup.style.display = 'block';
+            popup.innerText = message;
+
+            setTimeout(() => {
+                popup.style.display = 'none';
+            }, 5000);
+        }
+    </script>
+</head>
+
+<body>
+    <h1>50% Video Progress Popup</h1>
+
+    <div id="popup"></div>
+
+    <div id="playerContainer">
+        <iframe id="videoPlayer" width="560" height="315" src="https://www.youtube.com/embed/YE7VzlLtp-4?enablejsapi=1"
+            frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <script src="https://www.youtube.com/iframe_api"></script>
+</body>
+
+</html>

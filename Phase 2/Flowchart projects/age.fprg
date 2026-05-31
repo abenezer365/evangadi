@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 04:54:47 AM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNDoyNToxOCBBTTsyNzY0"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNDo1NDo0NyBBTTsxOzI4NzY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="age" type="Real" array="False" size=""/>
+            <output expression="&quot;write you age?&quot;" newline="True"/>
+            <input variable="age"/>
+            <if expression="age &gt; 18">
+                <then>
+                    <output expression="&quot;you are adult men just perform what you have to do!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Baby you are just a child you must listen to your families!&quot;" newline="True"/>
+                </else>
+            </if>
+            <output expression="&quot;powered by Abel programs&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegEx Practice</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .main {
+            display: grid;
+            grid-template-rows: 5vh 90vh 5vh;
+            grid-template-columns: 20vw 1fr;
+            grid-template-areas:
+                " header header "
+                " sidebar body "
+                " sidebar footer "
+            ;
+        }
+
+        .header {
+            background-color: crimson;
+            grid-area: header;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .sidebar {
+            background-color: yellowgreen;
+            grid-area: sidebar;
+        }
+
+        .body {
+            background-color: violet;
+            grid-area: body;
+        }
+
+        .footer {
+            background-color: teal;
+            grid-area: footer;
+        }
+
+        @media (max-width:700px) {
+            .main {
+                grid-template-areas:
+                    " header header "
+                    " body body "
+                    " footer footer "
+                ;
+            }
+
+            .sidebar {
+                display: none;
+            }
+        }
+
+        .menuBar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 20vw;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="item header">
+            <div>Header</div>
+            <div id="menu">Menu</div>
+        </div>
+        <div id="sidebar" class="item sidebar">Sidebar</div>
+        <div class="item body">Body</div>
+        <div class="item footer">Footer</div>
+    </div>
+    <div class="menuBar">
+
+    </div>
+    <!-- <input type="text" id="search" placeholder="Search here..." />
+    <ul id="results">
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+        <li>Grapes</li>
+    </ul> -->
+
+    <!-- <form id="form" action="#">
+        <input id="password" type="password" placeholder="Password" required>
+        <input type="submit">
+    </form> -->
+    <script>
+        const menuBtn = document.getElementById('menu')
+        const sidebar = document.getElementById('sidebar')
+        menuBtn.addEventListener('click', () => {
+            sidebar.style.display = 'block'
+        })
+        // let form = document.getElementById('form')
+        // let passwordInput = document.getElementById('password')
+
+        // form.addEventListener('submit', (e) => {
+        //     e.preventDefault()
+        //     let password = passwordInput.value
+        //     let pattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/
+        //     const result = pattern.test(password)
+        //     if (result) {
+        //         alert('Succesfully logged in')
+        //     }
+        //     else {
+        //         passwordInput.style.border = '1px solid red';
+        //         passwordInput.style('border: red 1px solid')
+        //         passwordInput.value() = ''
+        //     }
+        // })
+        // const input = document.getElementById("search");
+        // const items = document.querySelectorAll("#results li");
+
+        // input.addEventListener("input", () => {
+        //     const keyword = input.value;
+        //     const regex = new RegExp(keyword, "i"); // "i" for case-insensitive
+
+        //     items.forEach(item => {
+        //         if (regex.test(item.textContent)) {
+        //             item.style.display = "list-item";
+        //         } else {
+        //             item.style.display = "none";
+        //         }
+        //     });
+        // });
+
+    </script>
+</body>
+
+
+</html>

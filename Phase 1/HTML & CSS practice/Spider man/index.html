@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-man hover</title>
+    <style>
+        body {
+            background: url(Background.jpg);
+            background-size: 100%;
+        }
+
+        .list {
+            display: flex;
+            justify-items: center;
+            margin-top: 30px;
+            justify-content: center;
+
+        }
+
+        .list:hover .item {
+            filter: grayscale(1) blur(10px)
+        }
+
+        .list:hover .item:hover {
+            filter: none;
+        }
+
+        .item {
+            width: 400px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="list">
+        <div><img class="item" src="character.png" alt=""></div>
+        <div><img class="item" style="transform: scaleX(-1);" src="character.png" alt=""></div>
+    </div>
+</body>
+
+</html>

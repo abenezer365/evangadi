@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 07:50:20 AM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNzo0NTo0MiBBTTsyNzY2"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNzo1MDoyMCBBTTsyOzI4Njc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="areaOfCircle" type="Real" array="False" size=""/>
+            <declare name="radius" type="Real" array="False" size=""/>
+            <output expression="&quot;write the radius of the circle!&quot;" newline="True"/>
+            <input variable="radius"/>
+            <assign variable="areaOfCircle" expression="radius * 2 * 3.14"/>
+            <output expression="&quot;The area of the circle is &quot; &amp; areaOfCircle &amp; &quot;m^2&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

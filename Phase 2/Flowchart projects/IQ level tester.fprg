@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 06:12:50 AM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNjowMTo1MiBBTTsyNzU4"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNjoxMjo1MCBBTTsxOzI4NjY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="maths" type="Integer" array="False" size=""/>
+            <output expression="&quot;write your maths score (out of 100%)&quot;" newline="True"/>
+            <input variable="maths"/>
+            <declare name="physics" type="Integer" array="False" size=""/>
+            <output expression="&quot;write your physics score (out of 100%)&quot;" newline="True"/>
+            <input variable="physics"/>
+            <declare name="chemistry" type="Integer" array="False" size=""/>
+            <output expression="&quot;write you chemistry score (out of 100%)&quot;" newline="True"/>
+            <input variable="chemistry"/>
+            <declare name="biology" type="Integer" array="False" size=""/>
+            <output expression="&quot;write you biology score (out of 100%)&quot;" newline="True"/>
+            <input variable="biology"/>
+            <declare name="IQ" type="Integer" array="False" size=""/>
+            <output expression="&quot;your IQ level (out of 100%) is...&quot;" newline="True"/>
+            <assign variable="IQ" expression="maths + physics + chemistry + biology"/>
+            <assign variable="IQ" expression="IQ / 4"/>
+            <output expression="IQ" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

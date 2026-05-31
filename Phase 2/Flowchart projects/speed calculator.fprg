@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 06:01:14 AM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNTo0MDoyMiBBTTsyNzU3"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNjowMToxNCBBTTsxOzI4NjQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="meter" type="Integer" array="False" size=""/>
+            <output expression="&quot;write the distance (in meter)&quot;" newline="True"/>
+            <input variable="meter"/>
+            <declare name="second" type="Integer" array="False" size=""/>
+            <output expression="&quot;write time (in second)&quot;" newline="True"/>
+            <input variable="second"/>
+            <declare name="speed" type="Integer" array="False" size=""/>
+            <assign variable="speed" expression="meter / second"/>
+            <output expression="&quot;your speed is...&quot;" newline="True"/>
+            <output expression="speed" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

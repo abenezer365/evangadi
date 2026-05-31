@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the Abenezer Zewge 1.0
+---------------------------------------------------
+
+app_name - 						Abenezer Zewge
+app_alias - 					abenezerzewge
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				Adis Abeba
+app_author_country - 			Ethiopia
+app_password - 					7GB6hdLl9Fqc
+app_versionName - 				versionName "1.0"
+app_versionCode - 				100
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Thursday 6th of February 2025 01:22:33 PM
+
+https://www.webintoapp.com
+---------------------------------------------------
+

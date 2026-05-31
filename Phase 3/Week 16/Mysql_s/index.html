@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Apple iPhone Manager</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+        }
+
+        header {
+            padding: 20px;
+            background-color: #1f1f1f;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            margin: 0;
+            color: #ffffff;
+            font-size: 28px;
+        }
+
+        .nav-buttons {
+            margin-top: 15px;
+        }
+
+        .nav-buttons button {
+            background-color: #0071e3;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: transform 0.2s, background-color 0.3s;
+        }
+
+        .nav-buttons button:hover {
+            background-color: #005bb5;
+            transform: scale(1.05);
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        #content {
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        .home-content {
+            max-width: 800px;
+            margin: 100px auto;
+            text-align: center;
+        }
+
+        .home-title {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .home-subtitle {
+            font-size: 20px;
+            color: #aaaaaa;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>📱 Apple Product Manager</h1>
+        <div class="nav-buttons">
+            <button onclick="loadPage('home')">Home</button>
+            <button onclick="loadPage('pages/add.html')">Add Product</button>
+            <a href="./pages/view.html"><button>View Product</button></a>
+            <button onclick="loadPage('pages/delete.html')">Delete Product</button>
+            <button onclick="loadPage('pages/log.html')">Logs</button>
+            <button><a href="/install">Install database</a></button>
+        </div>
+    </header>
+
+    <main>
+        <section id="content">
+            <div class="home-content">
+                <div class="home-title">Welcome to the iPhone Product Manager</div>
+                <div class="home-subtitle">Manage Apple products, view logs, and keep your database clean and updated.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        async function loadPage(page) {
+            const content = document.getElementById("content");
+            content.classList.remove("fade-in");
+
+            // Handle home page separately
+            if (page === 'home') {
+                content.innerHTML = `
+            <div class="home-content">
+                <div class="home-title">Welcome to the iPhone Product Manager</div>
+                <div class="home-subtitle">Manage Apple products, view logs, and keep your database clean and updated.</div>
+            </div>
+        `;
+                content.classList.add("fade-in");
+                return;
+            }
+
+            // For other pages
+            try {
+                const response = await fetch(page);
+                const html = await response.text();
+                content.innerHTML = html;
+                content.classList.add("fade-in");
+            } catch (err) {
+                content.innerHTML = `<p style="color: red;">Failed to load page: ${err}</p>`;
+            }
+        }
+    </script>
+</body>
+
+</html>

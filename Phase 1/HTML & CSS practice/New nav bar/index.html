@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donkey</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-image: url(Assets/donkey.jpg);
+            background-repeat: no-repeat;
+            background-size: 100%;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: -1;
+        }
+
+        body>* {
+            position: relative;
+            z-index: 1;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0px;
+            background-color: white;
+            box-shadow: 5px 5px 0px rgb(0, 0, 0, 0.1);
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        nav li {
+            list-style: none;
+            padding: 10px 0px;
+        }
+
+        nav li:hover {
+            background-color: rgb(254, 255, 184);
+            backdrop-filter: blur(10px);
+            border-radius: ;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-weight: 800;
+            padding: 10px 20px;
+        }
+
+        .menubtn {
+            display: none;
+        }
+
+        .menu-img {
+            display: none;
+        }
+
+        /* sidebar */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 250px;
+            height: 100vh;
+            flex-direction: column;
+            background-color: white;
+            backdrop-filter: blur(10);
+            box-shadow: -5px 0px 5px rgba(0, 0, 0, 0.13);
+            justify-content: flex-start;
+            padding-top: 20px;
+            display: none;
+        }
+
+        .body-main-txt {
+            font-weight: bolder;
+            text-align: center;
+            color: white;
+            margin-top: 100px;
+            font-size: 170px;
+        }
+
+        .description {
+            font-weight: normal;
+            text-align: center;
+            color: white;
+            font-size: 30px;
+        }
+
+        @media(max-width:1000px) {
+            .body-main-txt {
+                font-size: 110px;
+            }
+
+            .description {
+                font-size: 22px;
+            }
+        }
+
+        @media(max-width:700px) {
+            body {
+                background-size: cover;
+                background-size: auto 100vh;
+                background-position-x: center;
+            }
+
+            nav {
+                padding: 0px 0px;
+                display: block;
+            }
+
+            .hidden-m {
+                display: none;
+            }
+
+            .menu-img {
+                display: block;
+                float: right;
+                width: 32px;
+            }
+
+            .sidebar {
+                display: none;
+            }
+
+            .body-main-txt {
+                font-size: 50px;
+            }
+
+            .description {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick="closeSidebar()"><a href="#">Close</a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Places</a></li>
+            <li><a href="#">Market</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="#">FAQS</a></li>
+        </ul>
+        <ul>
+            <li><a class="hidden-m" href="#">Home</a></li>
+            <li><a class="hidden-m" href="#">Places</a></li>
+            <li><a class="hidden-m" href="#">Market</a></li>
+            <li><a class="hidden-m" href="#">Profile</a></li>
+            <li><a class="hidden-m" href="#">FAQS</a></li>
+            <li class="Menubtn" onclick="showSidebar()"><a href="#"><img class="menu-img" src="Assets/Menu.svg"
+                        alt=""></a></li>
+        </ul>
+    </nav>
+    <h1 class="body-main-txt">ማን ከአህያ በላይ</h1>
+    <p class="description">እንደውም ካንተ ይህንን ከምታየው ይሻላሉ!</p>
+</body>
+<script>
+    function closeSidebar() {
+        const sidebar = document.querySelector(".sidebar");
+        sidebar.style.display = "none";
+    }
+    function showSidebar() {
+        const sidebar = document.querySelector(".sidebar");
+        sidebar.style.display = "flex";
+    }
+</script>
+
+</html>

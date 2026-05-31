@@ -1,0 +1,9 @@
+THE AMERICAN RETAIILER BUSINESS TARGET ATACK
+    In december 2013, there was biggest american retailer business and the there was committes which work for this company under this company namely ventilation and air conditioning services (HVAC) contractors in which them have an acess to the main database.    Then atackers create a way to atack indirectly to the company by sending email atached to malicios software to the (HVAC) through trusted party to make them confidential which is called Encrypting Ransomware (Crypto Ransomware): This is common type encrypts the victim’s data, making it inaccessible. The attacker then demands a ransom in exchange for the encryption key needed to regain access to the affected data. then they send an email through trusted site then the ceo of (HVAC) clicked and opened the link.
+    At this time they finshed their work that they gain an acess to breach data belonging to 110 million customers, and they have acess to encrypted and unencrypted debit, credit and all their information is stolen.
+   In 2017 Target had to pay a settlement of $18,500,000 and agree to make changes to company like
+           - Develop and maintain a comprehensive information security program
+           - Safeguard people’s personal information
+           - Control who has access to the network and etc...
+   finally they seems like agreed and the go to a place where the hackers are sent an email for the negotiaion and they asked some qeustions and they sent another email by another email account so that the team was outside of the hackers house finaly they are able to caught.
+  Generally this busines 

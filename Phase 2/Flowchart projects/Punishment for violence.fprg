@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 06:14:23 PM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNzoxMjowMCBBTTsyNzU0"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNjoxNDoyMyBQTTszOzI4ODU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="freqeuncyOfViolence" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#4720;&#4635;&#4650;&#4813; &#4637;&#4757; &#4843;&#4613;&#4621; &#4874;&#4828; &#4768;&#4901;&#4941;&#4727;&#4621;&quot;" newline="True"/>
+            <input variable="freqeuncyOfViolence"/>
+            <if expression="freqeuncyOfViolence &gt; 1">
+                <then>
+                    <if expression="freqeuncyOfViolence &gt; 3">
+                        <then>
+                            <output expression="&quot;&#4720;&#4635;&#4650;&#4813; &#4845;&#4707;&#4648;&#4653;&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;&#4621;&#4865; &#4808;&#4619;&#4869; &#4843;&#4637;&#4899;&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <if expression="freqeuncyOfViolence &gt; 0">
+                        <then>
+                            <output expression="&quot;&#4720;&#4635;&#4650;&#4813; &#4616;1 &#4781;&#4941;&#4616; &#4874;&#4828; &#4845;&#4672;&#4899;&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;&#4720;&#4635;&#4650;&#4813; &#4845;&#4704;&#4648;&#4723;&#4723;&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <declare name="comment" type="String" array="False" size=""/>
+            <output expression="&quot;&#4677;&#4648;&#4723; &#4768;&#4616;&#4814;&#4725;&quot;" newline="True"/>
+            <input variable="comment"/>
+            <output expression="&quot;&#4608;&#4659;&#4710;&#4757; &#4720;&#4672;&#4709;&#4616;&#4755;&#4621; &#4773;&#4755;&#4632;&#4656;&#4877;&#4755;&#4616;&#4757;&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

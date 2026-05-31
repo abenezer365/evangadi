@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 10:07:40 AM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswNzo1MDoyNCBBTTsyNzYy"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODsxMDowNzo0MCBBTTsyOzI4NjU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="realNetPay" type="Integer" array="False" size=""/>
+            <declare name="netPay" type="Integer" array="False" size=""/>
+            <declare name="wage" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#4704;&#4656;&#4819;&#4725; &#4661;&#4757;&#4725; &#4845;&#4776;&#4936;&#4622;&#4723;&#4621;&quot;" newline="True"/>
+            <input variable="wage"/>
+            <declare name="hour" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#4896;&#4677;&#4619;&#4619; &#4840;&#4656;&#4649;&#4704;&#4725;&#4757; &#4656;&#4819;&#4725; &#4637;&#4757; &#4843;&#4613;&#4621; &#4752;&#4813;&quot;" newline="True"/>
+            <input variable="hour"/>
+            <assign variable="netPay" expression="wage * hour"/>
+            <if expression="netPay &gt; 1000">
+                <then>
+                    <declare name="tax" type="Integer" array="False" size=""/>
+                    <assign variable="tax" expression="netPay * 0.15"/>
+                    <output expression="&quot;&#4840;&#4720;&#4899;&#4651; &#4872;&#4706;&#4814; &quot; &amp; netPay - tax &amp; &quot;&#4752;&#4813;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="realNetPay" expression="netpay"/>
+                    <output expression="&quot;&#4840;&#4720;&#4899;&#4651; &#4872;&#4706;&#4814; &quot; &amp; netPay &amp; &quot;&#4752;&#4813;&quot;" newline="True"/>
+                </else>
+            </if>
+            <declare name="num1" type="Integer" array="False" size=""/>
+            <output expression="&quot;&#4768;&#4872;&#4621;&#4877;&#4622;&#4721;&#4757; &#4661;&#4616;&#4720;&#4896;&#4672;&#4633; &#4773;&#4755;&#4632;&#4656;&#4877;&#4755;&#4616;&#4757;&quot; &amp; &quot; &#4704;&#4768;&#4872;&#4621;&#4877;&#4622;&#4723;&#4733;&#4757; &#4776;&#4648;&#4777; 1 &#4845;&#4923;&#4937;&quot; &amp; &quot; &#4704;&#4768;&#4872;&#4621;&#4877;&#4622;&#4723;&#4733;&#4757; &#4779;&#4621;&#4648;&#4777; &#4848;&#4877;&#4638;  2 &#4845;&#4923;&#4937;&quot;" newline="True"/>
+            <input variable="num1"/>
+            <if expression="num1 = 1">
+                <then>
+                    <output expression="&quot;&#4704;&#4899;&#4637; &#4773;&#4755;&#4632;&#4656;&#4877;&#4755;&#4616;&#4757;&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="num1 = 2">
+                        <then>
+                            <output expression="&quot;&#4637;&#4752;&#4813; &#4768;&#4617;&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;&#4840;&#4720;&#4659;&#4659;&#4720; &#4673;&#4621;&#4941; &#4720;&#4909;&#4752;&#4811;&#4621;&quot;" newline="True"/>
+                            <call expression=""/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

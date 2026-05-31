@@ -1,0 +1,34 @@
+You've reached the end of the audit. Here's what you answered. Make note of your responses – we'll ask you to refer back to these at the end of the course.
+
+1. When you start your computer, do you need to use a password to log in?
+Your answer: *Yes
+*
+2. When you leave your computer for a break, does it require you to enter a password before you can start working again?
+Your answer: *Yes
+*
+3. Where do you keep your passwords for your computer and for logging on to websites and social media?
+Your answer: Stored in a password manager application
+
+4. Do you use a single password on more than one website?
+Your answer: Yes
+
+5. Do you use antivirus software on your computer?
+Your answer: Yes
+
+5b. Is your antivirus software up to date?
+Your answer: No
+
+6. Do you regularly update the software you use?
+Your answer: *No
+
+*7. Do you use a firewall on your router or on your computer to protect you from attackers?
+Your answer: *I don't know
+*
+8. Do you have backups of your important data stored somewhere other than your computer (such as on another disk drive, computer or in the cloud)?
+Your answer: *No
+*
+9. Have you ever been the victim of a computer-crime such as a virus or other malicious software or online fraud?
+Your answer: *Yes
+
+*9b. What type of crime was committed against you?
+Your answer: *Data on my computer was damaged or made unusable

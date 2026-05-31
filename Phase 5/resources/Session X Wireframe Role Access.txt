@@ -1,0 +1,31 @@
+✅ Role Access Table: What Each Role Can and Can’t Do
+
+| Feature / Page                       | Admin 👑 | Manager 🧑‍💼 | Employee 👨‍🔧 |
+| ------------------------------------ | :------: | :-----------: | :------------: |
+| View Home/About/Services/Contact     |     ✅    |       ✅       |        ✅       |
+| Login                                |     ✅    |       ✅       |        ✅       |
+| View Order Details (Public Link)     |     ✅    |       ✅       |        ✅       |
+| Access Admin Dashboard               |     ✅    |       ❌       |        ❌       |
+| Manage Employees                     |     ✅    |       ❌       |        ❌       |
+| View Employees List                  |     ✅    |       ❌       |        ❌       |
+| Add Employee                         |     ✅    |       ❌       |        ❌       |
+| Edit Employee                        |     ✅    |       ❌       |        ❌       |
+| Manage Customers                     |     ✅    |       ✅       |        ❌       |
+| View Customers List                  |     ✅    |       ✅       |        ❌       |
+| Add Customer                         |     ✅    |       ✅       |        ❌       |
+| Edit Customer                        |     ✅    |       ✅       |        ❌       |
+| View Customer Details                |     ✅    |       ✅       |        ❌       |
+| Add Vehicle to Customer              |     ✅    |       ✅       |        ❌       |
+| Manage Orders                        |     ✅    |       ✅       |        ✅       |
+| View Orders List                     |     ✅    |       ✅       |        ✅       |
+| Add Order                            |     ✅    |       ✅       |        ❌       |
+| Edit Order                           |     ✅    |       ✅       |        ❌       |
+| Manage Services                      |     ✅    |       ❌       |        ❌       |
+| View Services                        |     ✅    |       ❌       |        ❌       |
+| Add Service                          |     ✅    |       ❌       |        ❌       |
+
+
+      🧠 Legend:
+
+✅ = Can access / do
+❌ = Cannot access / do

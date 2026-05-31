@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="Abel"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2024-06-08 08:43:18 AM"/>
+        <attribute name="created" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wNzswNzozMDoxMyBBTTsyNzU3"/>
+        <attribute name="edited" value="QWJlbDtERVNLVE9QLVRSSVMzVFE7MjAyNC0wNi0wODswODo0MzoxOCBBTTszOzI4Nzg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="speed" type="Integer" array="False" size=""/>
+            <output expression="&quot;write speed&quot;" newline="True"/>
+            <input variable="speed"/>
+            <if expression="speed &lt; 40">
+                <then>
+                    <output expression="&quot;Reasonable speed&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="speed &gt; 60">
+                        <then>
+                            <output expression="&quot;excessive speed,you are at high risk for trafic accident&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;you are in a medium speed! be carefull&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

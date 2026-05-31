@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book your soul</title>
+  <link rel="shortcut icon" href="./assets/images/favicon-32x32.png" type="image/x-icon">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap');
+
+    * {
+      padding: 0;
+      margin: 0;
+      font-family: 'Red Hat Text';
+      font-style: normal;
+      font-weight: 300 700;
+    }
+
+    body {
+      background-color: rgb(230, 230, 230);
+    }
+
+    .main {
+      display: flex;
+      margin: 100px auto 0px auto;
+      padding: 70px 80px;
+      width: 80%;
+      height: 1050px;
+      background-color: rgb(255, 237, 237);
+      border-radius: 5px;
+      box-shadow: -10px 8px 10px rgba(0, 0, 0, 0.103), 10px 8px 10px rgba(0, 0, 0, 0.103);
+    }
+
+    .deserts {
+      font-size: 16px;
+    }
+
+    .list-contaier {
+
+      width: 70%;
+      height: 100%;
+      border-radius: 10px;
+      flex-wrap: wrap;
+
+    }
+
+    .cart {
+      margin-left: 30px;
+      width: 30%;
+      height: 50%;
+      background-color: rgb(255, 255, 255);
+      border-radius: 10px;
+    }
+
+    .item {
+      margin-right: 13px;
+      margin-bottom: -40px;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+    }
+
+    .addToCart:hover {
+      background-color: orangered;
+      color: white;
+    }
+
+    .addToCart {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      align-content: center;
+      align-items: center;
+      background-color: white;
+      border: 2px solid orangered;
+      border-radius: 20px;
+      width: 150px;
+      cursor: pointer;
+    }
+
+    .addToCart img {
+      width: 23px;
+      height: 30px;
+    }
+
+    .price {
+      color: orangered;
+      font-size: 14px;
+    }
+
+    .catalog {
+      font-size: 14px;
+    }
+
+    .title {
+      font-size: 18px;
+    }
+
+    .items {
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <section class="main">
+    <div class="list-contaier">
+      <h1 class="desserts">Desserts</h1>
+      <div class="real-container">
+
+        <div class="items">
+          <div class="item">
+            <img src="./assets/images/image-waffle-desktop.jpg" alt="">
+            <button class="addToCart"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add
+              to Cart</button>
+          </div>
+          <p class="catalog">Waffle</p>
+          <h3 class="title">Waffle with berries</h3>
+          <p class="price">$6.50</p>
+        </div>
+
+        <div class="items">
+          <div class="item">
+            <img src="./assets/images/image-creme-brulee-desktop.jpg" alt="">
+            <button class="addToCart"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="catalog">Creme Bruly</p>
+          <h3 class="title">Vanila Bean Creme Bruly</h3>
+          <p class="price">$7.00</p>
+        </div>
+
+        <div class="items">
+          <div class="item">
+            <img src="./assets/images/image-macaron-desktop.jpg" alt="">
+            <button class="addToCart"><img class="addToCart-logo" src="./assets/images/icon-add-to-cart.svg" alt="">Add
+              to Cart</button>
+          </div>
+          <p class="catalog">Macaro</p>
+          <h3 class="title">Macaro Mix of Five</h3>
+          <p class="price">$8.00</p>
+        </div>
+        <div class="item">
+          <img src="./assets/images/image-waffle-desktop.jpg" alt="">
+          <button class="addToCart">
+            <img class="addToCart-logo" src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart
+          </button>
+        </div>
+
+        <div class="items">
+          <div class="item">
+            <img src="./assets/images/image-baklava-desktop.jpg" alt="">
+            <button class="addToCart"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="catalog">Baklava</p>
+          <h3 class="title">Poistacho Baklava</h3>
+          <p class="price">$4.00</p>
+        </div>
+        <div class="items">
+          <div class="item">
+            <img src="./assets/images/image-meringue-desktop.jpg" alt="">
+            <button class="addToCart"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="catalog">Pie</p>
+          <h3 class="title">Lemmon Merigue pie</h3>
+          <p class="price">$5.00</p>
+        </div>
+        <div class="items">
+          <div class="item">
+            <img src="./assets/images/image-cake-desktop.jpg" alt="">
+            <button class="addToCart"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="catalog">Cake</p>
+          <h3 class="title">Doule Triple Cake</h3>
+          <p class="price">$6.50</p>
+        </div>
+        <div class="items">
+          <div class="item">
+            <img src="./assets/images/image-brownie-desktop.jpg" alt="">
+            <button class="addToCart"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="catalog">Creme</p>
+          <h3 class="title">Chocolate creme</h3>
+          <p class="price">$9.00</p>
+        </div>
+        <div class="items">
+          <div class="item">
+            <img src="./assets/images/image-panna-cotta-desktop.jpg" alt="">
+            <button class="addToCart"><img src="./assets/images/icon-add-to-cart.svg" alt="">Add to Cart</button>
+          </div>
+          <p class="catalog">Creme</p>
+          <h3 class="title">Ice cold White Creme</h3>
+          <p class="price">$3.00</p>
+        </div>
+      </div>
+    </div>
+    <div class="cart">
+    </div>
+  </section>
+</body>
+
+</html>

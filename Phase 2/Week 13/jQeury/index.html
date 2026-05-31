@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>jQuery Practice</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+  <h1 style=" font-weight: 900;">jQuery Practice</h1>
+
+  <h4>For Question 1:</h4>
+  <div id="sample1">
+    <p>This is a sample content. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lectus justo, suscipit
+      ac justo at, pretium eleifend leo. Praesent ipsum ante, elementum finibus gravida eu, tempor vitae mi. Sed
+      molestie mauris nec eros finibus auctor. Integer non massa metus. Duis in tortor nec magna pellentesque dictum.
+      Nunc tristique in sem ac hendrerit. Duis semper turpis fringilla urna rutrum vulputate.</p>
+
+    <p>Aliquam lobortis fermentum arcu ut dignissim. Vestibulum quis lorem risus. Quisque cursus, lorem vitae sagittis
+      posuere, sem turpis rhoncus magna, a consectetur est nisl ac quam. Cras faucibus venenatis orci ultrices
+      elementum. Nulla facilisi. Praesent libero tellus, egestas vel mauris at, aliquet ullamcorper odio. Aliquam auctor
+      laoreet enim vel dictum. Fusce a neque condimentum, suscipit dolor vel, placerat arcu. Nunc vel sapien eleifend,
+      dignissim ex nec, interdum velit. Duis elit lorem, malesuada et sodales ut, sodales quis mi.</p>
+  </div>
+
+  <hr>
+
+  <h4>For Question 2:</h4>
+  <h5>List of top Tech companies</h5>
+  <div>
+    <ul id="techCompanies">
+      <li class="red">Apple</li>
+      <li class="blue">Samsung</li>
+      <li class="blue">Foxconn</li>
+      <li class="red">Alphabet</li>
+      <li class="blue">Microsoft</li>
+      <li class="red">Huawei</li>
+      <li class="blue">Dell</li>
+      <li class="red">Hitachi</li>
+      <li class="blue">IBM</li>
+      <li class="blue">Sony</li>
+    </ul>
+
+    <div id="blueCompanies">
+      <p>How many of the companies above are colored blue? Display the result below.</p>
+    </div>
+  </div>
+
+  <hr>
+  <h4>For Question 3:</h4>
+  <h5>The Sum and Average of two numbers</h5>
+  <form id="adder" action="#" method="POST">
+    <div class="form-values">
+      <p>
+        First value<br />
+        <input id="input1" type="text" name="first-value" placeholder="First value" />
+      </p>
+      <p>
+        Second value<br />
+        <input id="input2" type="text" name="second-value" placeholder="Second value" />
+      </p>
+    </div>
+    <br />
+    <button id="submitButton" type="submit">Sum and Average</button>
+  </form>
+  <br />
+  <div id="sum">Result will be displayed here</div>
+  <br />
+  <hr>
+  <pre>My code</pre>
+  <!-- Second Form -->
+  <div id="form2-container">
+    <h2 class="form-title">Register Here</h2>
+    <form id="form2" action="#" method="post">
+      <div class="form-group">
+        <label for="fname">First Name</label>
+        <input type="text" name="fname" id="fname" class="form-input" placeholder="Enter your first name">
+        <div class="place1"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="lname">Last Name</label>
+        <input type="text" name="lname" id="lname" class="form-input" placeholder="Enter your last name">
+        <div class="place2"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="text" name="email" id="email" class="form-input" placeholder="Enter your email">
+        <div class="place3"></div>
+      </div>
+
+      <button type="submit" id="form2-submit">Submit</button>
+    </form>
+  </div>
+  <div class="submitted">
+    <h3 class="submitTitle">Seccessfully submitted the Information below:</h3>
+    <p class="submitDesc"><strong>First Name:</strong> <span class="fname"></span></p>
+    <p class="submitDesc"><strong>Last Name:</strong> <span class="lname"></span></p>
+    <p class="submitDesc"><strong>Email:</strong> <span class="email"></span></p>
+  </div>
+  <a style="display: flex; justify-content: center; text-decoration: none; padding: 10px;"
+    href="responsive-code-jquery-for-footer/index.html"><button style="padding: 10px;">Go
+      to
+      question 5 (Apple's interactivity
+      project)</button></a>
+  <script src="JS/jquery-3.7.1.js"></script>
+  <script src="JS/script.js"></script>
+</body>
+
+</html>
